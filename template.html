@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- القالب: صفحة HTML واحدة. العناصر النائبة الثلاثة (الأنماط، المحرّك، المحطات) تُستبدل وقت البناء (build.mjs) بمحتوى الملفات الفعلية. لا يوجد أي رابط خارجي: لا خطوط من الإنترنت ولا مكتبات — التطبيق يعمل أوفلاين تمامًا، وكل الأهداف وهمية داخل الصفحة. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مختبر الأمن السيبراني — Cybersecurity Lab</title>
+<meta name="description" content="مئة محطة تدريب تفاعلية: تشنّ الهجوم على هدف وهمي داخل الصفحة، تشوفه بينجح، وتقرأ الطلب والسجل والحالة، ثم تفعّل الدفاع فيفشل. أوفلاين، ملف واحد، عربي وإنجليزي. A hundred stations: run the attack on a dummy target inside the page, watch it work, read the request, the log line and the state, then switch the defence on and watch it fail.">
+<!-- كل التنسيقات تُدمج هنا داخل وسم style واحد. -->
+<style>/*{{STYLES}}*/</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><div style="padding:40px;font-family:sans-serif">This lab needs JavaScript. · هذا المختبر يحتاج تشغيل JavaScript.</div></noscript>
+<!-- المحرّك أولًا لأنه يعرّف SEC وSEC.define، والمحطات بعده تسجّل نفسها في المصفوفة عند التحميل. -->
+<script>/*{{CORE}}*/</script>
+<script>/*{{STATIONS}}*/</script>
+</body>
+</html>

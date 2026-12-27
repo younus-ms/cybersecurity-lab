@@ -1,0 +1,5 @@
+*.zip
+node_modules/
+.DS_Store
+shot*.png
+c1-*.png
